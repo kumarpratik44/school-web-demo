@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ram Gulam Rai P.G. College | Official Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="fixed w-full z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-orange-600 text-white p-2 rounded-full h-10 w-10 flex items-center justify-center font-bold">RG</div>
+                <h1 class="text-xl font-bold text-orange-700 hidden md:block">RGR P.G. College</h1>
+            </div>
+            
+            <button id="menu-btn" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+
+            <ul class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <li><a href="#home" class="hover:text-orange-600 transition">Home</a></li>
+                <li><a href="#about" class="hover:text-orange-600 transition">About</a></li>
+                <li><a href="#degrees" class="hover:text-orange-600 transition">Degrees</a></li>
+                <li><a href="#gallery" class="hover:text-orange-600 transition">Gallery</a></li>
+                <li><a href="#contact" class="hover:text-orange-600 transition">Contact</a></li>
+            </ul>
+        </div>
+        <div id="mobile-menu" class="hidden bg-white w-full border-t p-4 space-y-4 md:hidden">
+            <a href="#home" class="block py-2">Home</a>
+            <a href="#about" class="block py-2">About</a>
+            <a href="#degrees" class="block py-2">Degrees</a>
+            <a href="#gallery" class="block py-2">Gallery</a>
+            <a href="#contact" class="block py-2">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient h-screen flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">Ram Gulam Rai P.G. College</h2>
+            <p class="text-xl md:text-2xl mb-8 text-orange-200 uppercase tracking-widest italic font-light">"Gyan, Sanskar aur Bhavishya ka Sangam"</p>
+            <p class="mb-8 max-w-2xl mx-auto opacity-90">Banakata Shiv, Sallahpur, Bhatni Bazar, Deoria.</p>
+            <a href="#contact" class="bg-orange-600 hover:bg-orange-700 text-white px-8 py-3 rounded-full font-bold transition">Apply Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="College" class="rounded-lg shadow-xl">
+            </div>
+            <div class="md:w-1/2">
+                <h3 class="text-3xl font-bold text-gray-800 mb-4 border-l-4 border-orange-600 pl-4">About Our College</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">Ram Gulam Rai P.G. College Deoria ka ek pratishthit sansthan hai. Humara lakshya chhatron ko uchh-stariya shiksha aur anushasan pradan karna hai.</p>
+                <div class="bg-orange-50 p-6 rounded-lg italic border-r-4 border-orange-600">
+                    <p class="mb-4">"Shiksha hi wo shakti hai jo poore samaj ko badalne ka dum rakhti hai. Humara har kadam chhatron ke bright future ke liye hai."</p>
+                    <span class="font-bold text-orange-700">— Umashankar Rai Ji (Director)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="degrees" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-12">Degrees We Offer</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md hover:-translate-y-2 transition duration-300 border-b-4 border-orange-600">
+                    <i class="fas fa-graduation-cap text-4xl text-orange-600 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">B.A. (Bachelor of Arts)</h4>
+                    <p class="text-gray-500">History, Political Science, Hindi, English & more.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:-translate-y-2 transition duration-300 border-b-4 border-orange-600">
+                    <i class="fas fa-microscope text-4xl text-orange-600 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">B.Sc. (Bachelor of Science)</h4>
+                    <p class="text-gray-500">Physics, Chemistry, Maths & Biology groups.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:-translate-y-2 transition duration-300 border-b-4 border-orange-600">
+                    <i class="fas fa-user-tie text-4xl text-orange-600 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">P.G. Courses</h4>
+                    <p class="text-gray-500">Master's degrees in various academic streams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-20 container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12">Campus Gallery</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756ebafe3?auto=format&fit=crop&w=400&q=80" class="rounded shadow hover:opacity-80 transition cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" class="rounded shadow hover:opacity-80 transition cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb28f74b671?auto=format&fit=crop&w=400&q=80" class="rounded shadow hover:opacity-80 transition cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=400&q=80" class="rounded shadow hover:opacity-80 transition cursor-pointer">
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 border-b border-gray-700 pb-12">
+            <div>
+                <h4 class="text-2xl font-bold text-orange-500 mb-6">Contact Us</h4>
+                <p class="mb-4"><i class="fas fa-map-marker-alt text-orange-500 mr-3"></i> BANAKATA SHIV, Sallahpur,<br>Bhatni Bazar, Deoria, India, 274401</p>
+                <p class="mb-4"><i class="fas fa-phone text-orange-500 mr-3"></i> +91 00000 00000</p>
+                <p><i class="fas fa-envelope text-orange-500 mr-3"></i> info@rgrpgcollege.com</p>
+            </div>
+            <div>
+                <h4 class="text-2xl font-bold text-orange-500 mb-6">Enquiry Now</h4>
+                <form class="space-y-4">
+                    <input type="text" placeholder="Your Name" class="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none">
+                    <input type="email" placeholder="Email" class="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none">
+                    <button class="bg-orange-600 hover:bg-orange-700 w-full py-2 rounded font-bold transition">Send Message</button>
+                </form>
+            </div>
+            <div>
+                <h4 class="text-2xl font-bold text-orange-500 mb-6">Find Us</h4>
+                <div class="h-48 bg-gray-700 rounded-lg overflow-hidden flex items-center justify-center">
+                    <p class="text-sm opacity-50">Google Map Placeholder</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-10 text-gray-500 text-sm">© 2026 Ram Gulam Rai P.G. College. Designed by - Nirmala Infosystem</p>
+    </footer>
+
+    <script>
+        // Simple Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
